@@ -9,3 +9,5 @@
 5. Funding and Operational Support
 6. Staffing and Instructional Support 
 7. Marketing And Publicity
+
+# 02. Class Diagrams
