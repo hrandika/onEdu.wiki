@@ -11,4 +11,4 @@
 7. Marketing And Publicity
 
 # 02. Class Diagrams
-![](file:///C:/Users/ravihansa/Desktop/onEdu%20class%20diagram.png)
+
