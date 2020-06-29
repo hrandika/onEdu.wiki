@@ -9,5 +9,5 @@
 7. Marketing And Publicity
 
 # 02. Class Diagrams
-[https://drive.google.com/file/d/1npCmgYnqsuftR7MQWHwy8X5ZnmO_RG8z/view?usp=sharing](https://drive.google.com/file/d/1npCmgYnqsuftR7MQWHwy8X5ZnmO_RG8z/view?usp=sharing)
+
 
