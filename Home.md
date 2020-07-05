@@ -9,5 +9,6 @@
 7. Marketing And Publicity
 
 # 02. Class Diagrams
+# 03. Modified class diagram
 
 
